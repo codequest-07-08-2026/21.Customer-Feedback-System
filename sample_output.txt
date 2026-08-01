@@ -1,0 +1,75 @@
+===== Customer Feedback System =====
+1. Add Feedback
+2. View All Feedback
+3. View Feedback by ID
+4. Delete Feedback by ID
+5. View Overall Average Rating
+6. Generate Product-wise Average Rating Report
+7. Exit
+Enter your choice: 1
+Enter customer name: Ananya Rao
+Enter product name: Wireless Mouse
+Enter rating (1-5): 4
+Enter comment: Good build quality and responsive tracking.
+Feedback added successfully with ID: 1
+
+===== Customer Feedback System =====
+1. Add Feedback
+2. View All Feedback
+3. View Feedback by ID
+4. Delete Feedback by ID
+5. View Overall Average Rating
+6. Generate Product-wise Average Rating Report
+7. Exit
+Enter your choice: 1
+Enter customer name: Karthik Iyer
+Enter product name: Wireless Mouse
+Enter rating (1-5): 4
+Enter comment: Works well, battery life could be better.
+Feedback added successfully with ID: 2
+
+===== Customer Feedback System =====
+1. Add Feedback
+2. View All Feedback
+3. View Feedback by ID
+4. Delete Feedback by ID
+5. View Overall Average Rating
+6. Generate Product-wise Average Rating Report
+7. Exit
+Enter your choice: 1
+Enter customer name: Divya Menon
+Enter product name: Bluetooth Speaker
+Enter rating (1-5): 5
+Enter comment: Excellent sound quality for the price.
+Feedback added successfully with ID: 3
+
+===== Customer Feedback System =====
+1. Add Feedback
+2. View All Feedback
+3. View Feedback by ID
+4. Delete Feedback by ID
+5. View Overall Average Rating
+6. Generate Product-wise Average Rating Report
+7. Exit
+Enter your choice: 6
+
+---- Product-wise Average Rating Report ----
+Product: Wireless Mouse
+Total Feedback: 2
+Average Rating: 4
+
+Product: Bluetooth Speaker
+Total Feedback: 1
+Average Rating: 5
+-------------------------------
+
+===== Customer Feedback System =====
+1. Add Feedback
+2. View All Feedback
+3. View Feedback by ID
+4. Delete Feedback by ID
+5. View Overall Average Rating
+6. Generate Product-wise Average Rating Report
+7. Exit
+Enter your choice: 7
+Exiting Customer Feedback System. Goodbye!
